@@ -18,8 +18,8 @@ export const PAYMENT_METHODS: PaymentMethod[] = [
   {
     id: "zelle",
     name: "ZELLE",
-    value: "6692999245",
-    displayValue: "6692999245",
+    value: "7024150055",
+    displayValue: "7024150055",
     valueLabel: "Zelle phone number",
     recipient: "ANGHELO JOVEL",
     brandColor: "#7414CA",
