@@ -38,14 +38,14 @@ export const VIDEO_SRC =
   "https://assets.cdn.filesafe.space/AK3rMDJ4AS5yCkfu1EPy/media/6ad2530186f4a10b2fa43fe8.mp4";
 
 export const MARQUEE_WORDS = [
-  "LAST DAYS — $2500",
-  "LOCK IN NOW",
-  "LAST DAYS — $2500",
-  "KEEP THIS PRICE FOREVER",
-  "LAST DAYS — $2500",
+  "STUD FEE — $3,500",
+  "BOOK NOW",
   "PINK BIG ROPE",
-  "LAST DAYS — $2500",
   "STUD SERVICE OPEN",
+  "STUD FEE — $3,500",
+  "PINK CHENZO",
+  "BOOK NOW",
+  "PINK BIG ROPE",
 ];
 
 /* ------------------------------------------------------------------ */
@@ -55,7 +55,7 @@ export const LINKS: BossLink[] = [
   {
     icon: "lock",
     label: "Lock-In Chenzo Stud",
-    sub: "Lock in with just $500 — keep the $2,500 price",
+    sub: "Reserve your breeding date with a $500 deposit",
     href: "/checkout/chenzo-lock-in",
     tier: "featured",
   },

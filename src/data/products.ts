@@ -22,7 +22,7 @@ export const CHECKOUT_PRODUCTS: Record<string, CheckoutProduct> = {
   "chenzo-lock-in": {
     id: "chenzo-lock-in",
     name: "Chenzo Stud — Lock-In",
-    tagline: "Reserve now and keep the $2,500 price",
+    tagline: "Reserve now with a $500 deposit",
     image:
       "https://assets.cdn.filesafe.space/AK3rMDJ4AS5yCkfu1EPy/media/6ad253c4436f78fefb3ff7b4.jpg",
     imageAlt: "Pink Chenzo — Isabella & Tan French Bulldog stud",
@@ -38,7 +38,7 @@ export const CHECKOUT_PRODUCTS: Record<string, CheckoutProduct> = {
     image:
       "https://assets.cdn.filesafe.space/AK3rMDJ4AS5yCkfu1EPy/media/6ad253c4436f78fefb3ff7b4.jpg",
     imageAlt: "Pink Chenzo — Isabella & Tan French Bulldog stud",
-    unitPrice: 2500,
+    unitPrice: 3500,
     mode: "pay",
     maxQty: 10,
     minLeadDays: 1,
