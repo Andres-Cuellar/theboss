@@ -65,8 +65,7 @@ export const PUPPY_OPTIONS = [
 export type Gender = "Male" | "Female" | "No preference";
 
 export interface ApplicationValues {
-  firstName: string;
-  lastName: string;
+  fullName: string;
   email: string;
   phone: string;
   cityState: string;
@@ -92,12 +91,14 @@ export function buildApplicationPayload({
   submittedAt,
   utm,
 }: ApplicationPayloadInput) {
+  const fullName = values.fullName.trim();
+  const firstName = fullName.split(/\s+/)[0] ?? "";
+
   return {
     form: "puppy_application",
     source: APPLICATION_SOURCE,
-    first_name: values.firstName.trim(),
-    last_name: values.lastName.trim(),
-    full_name: `${values.firstName.trim()} ${values.lastName.trim()}`.trim(),
+    full_name: fullName,
+    first_name: firstName,
     email: values.email.trim().toLowerCase(),
     phone: values.phone.trim(),
     city_state: values.cityState.trim(),

@@ -232,35 +232,19 @@ const whatsappHref = "https://wa.me/17024150055";
           </div>
 
           <form id="application-form" class="space-y-5">
-            <div class="grid grid-cols-1 gap-5 sm:grid-cols-2">
-              <div>
-                <label class={labelClass} for="first-name">First name</label>
-                <input
-                  id="first-name"
-                  name="first_name"
-                  type="text"
-                  class={inputClass}
-                  placeholder="Ex. John"
-                  autocomplete="given-name"
-                  minlength="2"
-                  maxlength="60"
-                  required
-                />
-              </div>
-              <div>
-                <label class={labelClass} for="last-name">Last name</label>
-                <input
-                  id="last-name"
-                  name="last_name"
-                  type="text"
-                  class={inputClass}
-                  placeholder="Ex. Taitor"
-                  autocomplete="family-name"
-                  minlength="2"
-                  maxlength="60"
-                  required
-                />
-              </div>
+            <div>
+              <label class={labelClass} for="full-name">Full name</label>
+              <input
+                id="full-name"
+                name="full_name"
+                type="text"
+                class={inputClass}
+                placeholder="Ex. John Taitor"
+                autocomplete="name"
+                minlength="2"
+                maxlength="90"
+                required
+              />
             </div>
 
             <div class="grid grid-cols-1 gap-5 sm:grid-cols-2">
@@ -534,8 +518,7 @@ const whatsappHref = "https://wa.me/17024150055";
     const form = document.getElementById("application-form") as HTMLFormElement | null;
 
     if (form) {
-      const firstInput = document.getElementById("first-name") as HTMLInputElement;
-      const lastInput = document.getElementById("last-name") as HTMLInputElement;
+      const fullNameInput = document.getElementById("full-name") as HTMLInputElement;
       const emailInput = document.getElementById("email") as HTMLInputElement;
       const phoneInput = document.getElementById("phone") as HTMLInputElement;
       const cityInput = document.getElementById("city-state") as HTMLInputElement;
@@ -644,8 +627,7 @@ const whatsappHref = "https://wa.me/17024150055";
         }
 
         const values = {
-          firstName: firstInput.value,
-          lastName: lastInput.value,
+          fullName: fullNameInput.value,
           email: emailInput.value,
           phone: phoneInput.value,
           cityState: cityInput.value,
