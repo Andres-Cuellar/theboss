@@ -4,7 +4,7 @@
  */
 
 export const APPLICATION_WEBHOOK_URL =
-  "https://ai.glumpstudio.com/webhook-test/f8574046-6496-4026-96ab-9b66ff0a317a";
+  "https://apiai.glumpstudio.com/webhook/f8574046-6496-4026-96ab-9b66ff0a317a";
 
 export const APPLICATION_SOURCE = "website_application";
 
