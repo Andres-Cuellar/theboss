@@ -1,0 +1,736 @@
+---
+import Layout from "../layouts/Layout.astro";
+import {
+  BUDGET_OPTIONS,
+  PUPPY_OPTIONS,
+  REFERRAL_OPTIONS,
+} from "../lib/application";
+import { PROFILE } from "../data/chenzo.links";
+
+const inputClass =
+  "w-full rounded-xl border border-white/12 bg-white/[0.05] px-4 py-3 text-[15px] text-white placeholder:text-white/30 transition focus:border-[#c4fb09]/70 focus:bg-white/[0.07] focus:outline-none focus:ring-4 focus:ring-[#c4fb09]/15";
+const labelClass =
+  "mb-2 block text-[12px] font-semibold tracking-[0.14em] text-white/60 uppercase";
+const selectClass = `${inputClass} appearance-none pr-11 [color-scheme:dark]`;
+const stepNumberClass =
+  "flex h-8 w-8 shrink-0 items-center justify-center rounded-full border border-[#c4fb09]/35 bg-[#c4fb09]/10 font-mono text-[11px] font-bold text-[#c4fb09]";
+
+const phone = "+1 (702) 415-0055";
+const phoneHref = "tel:+17024150055";
+const smsHref = "sms:+17024150055";
+const whatsappHref = "https://wa.me/17024150055";
+---
+
+<Layout
+  title="Puppy Application | The Boss Frenchies"
+  description="Apply for a French Bulldog puppy from The Boss Frenchies. Tell us what you're looking for and we'll send you all the details by email and text."
+  path="/application"
+  image="/chenzo.jpg"
+>
+  <!-- ===== Background layer ===== -->
+  <div class="pointer-events-none fixed inset-0 overflow-hidden" aria-hidden="true">
+    <div id="aurora-a" class="aurora aurora-a -top-40 left-1/2 h-[32rem] w-[50rem] -translate-x-1/2"></div>
+    <div id="aurora-b" class="aurora aurora-b -bottom-24 -right-32 h-[26rem] w-[26rem]"></div>
+    <div
+      class="absolute inset-0"
+      style="background-image: linear-gradient(rgba(255,255,255,0.03) 1px, transparent 1px); background-size: 100% 88px;"
+    >
+    </div>
+    <div class="absolute inset-0 bg-gradient-to-b from-void/70 via-void/20 to-void"></div>
+  </div>
+
+  <div class="relative mx-auto w-full max-w-6xl px-5 pb-16 sm:px-8">
+    <!-- ===== Top bar ===== -->
+    <header data-fade class="flex items-center justify-between gap-4 py-6">
+      <a href="/chenzo" class="group flex min-w-0 items-center gap-3">
+        <img
+          src="/logo-the-boss.jpg"
+          alt="The Boss Frenchies LV — logo"
+          width="1125"
+          height="1125"
+          class="h-11 w-11 rounded-xl object-cover transition-transform duration-300 group-hover:scale-105 sm:h-12 sm:w-12"
+          style="box-shadow: 0 0 26px rgba(196,251,9,0.22);"
+        />
+        <span class="min-w-0">
+          <span class="font-display block truncate text-lg leading-none tracking-wide text-white uppercase sm:text-xl">
+            The Boss Frenchies
+          </span>
+          <span class="mt-1 block text-[10px] tracking-[0.28em] text-white/40 uppercase">
+            {PROFILE.location}
+          </span>
+        </span>
+      </a>
+
+      <nav class="flex shrink-0 items-center gap-2 text-[11px] font-semibold tracking-[0.14em] uppercase">
+        <a
+          href="/chenzo"
+          class="hidden rounded-full border border-white/12 px-4 py-2 text-white/60 transition-colors hover:border-white/25 hover:text-white sm:inline-flex"
+        >
+          The Stud
+        </a>
+        <a
+          href={phoneHref}
+          class="inline-flex items-center gap-2 rounded-full border border-[#c4fb09]/35 bg-[#c4fb09]/10 px-4 py-2 text-[#c4fb09] transition-colors hover:bg-[#c4fb09]/20"
+        >
+          <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384" />
+          </svg>
+          <span class="hidden sm:inline">{phone}</span>
+          <span class="sm:hidden">Call</span>
+        </a>
+      </nav>
+    </header>
+
+    <main class="mt-4 grid gap-10 lg:mt-10 lg:grid-cols-[minmax(0,0.85fr)_minmax(0,1.15fr)] lg:items-start lg:gap-14">
+      <!-- ===== Intro column ===== -->
+      <section class="lg:sticky lg:top-10">
+        <p
+          data-fade
+          class="inline-flex items-center gap-2 rounded-full border border-[#c4fb09]/35 bg-[#c4fb09]/10 px-4 py-1.5 text-[10px] font-bold tracking-[0.24em] text-[#c4fb09] uppercase"
+        >
+          <span class="relative flex h-1.5 w-1.5">
+            <span class="absolute inline-flex h-full w-full animate-ping rounded-full bg-[#14ed16] opacity-75"></span>
+            <span class="relative inline-flex h-1.5 w-1.5 rounded-full bg-[#14ed16]"></span>
+          </span>
+          Puppy application
+        </p>
+
+        <h1
+          aria-label="We are excited to hear from you!"
+          class="font-display mt-5 leading-[0.92] uppercase"
+          style="font-size: clamp(2.6rem, 6.2vw, 4.6rem);"
+        >
+          <span data-fade class="block">We are excited</span>
+          <span data-fade class="text-boss-gradient block">to hear from you!</span>
+        </h1>
+
+        <p data-fade class="mt-6 max-w-lg text-[15px] leading-relaxed text-white/65">
+          You can reach us by filling out the form. Once it is completed and
+          submitted, we will send you an <span class="font-medium text-white">email</span>
+          (check junk mail) and a <span class="font-medium text-white">direct text message</span>
+          with all the information about our puppies.
+        </p>
+
+        <p data-fade class="mt-3 max-w-lg text-[15px] leading-relaxed text-white/65">
+          Our Frenchies puppies start at
+          <span class="font-semibold text-white">$7,500 and go up to $20,000+</span>,
+          depending on color and markings. Thank you for
+          your interest in The Boss Frenchies!
+        </p>
+
+        <!-- Price / colors card -->
+        <div
+          data-fade
+          class="mt-7 overflow-hidden rounded-2xl border border-white/10 bg-white/[0.04]"
+        >
+          <div class="flex items-center justify-between gap-4 border-b border-white/10 px-5 py-4">
+            <div>
+              <p class="font-display text-2xl leading-none text-white">$7,500 – $20,000+</p>
+              <p class="mt-1 text-[11px] tracking-[0.18em] text-white/40 uppercase">
+                Puppy price range
+              </p>
+            </div>
+            <span class="rounded-full border border-[#c4fb09]/35 bg-[#c4fb09]/10 px-3 py-1 text-[10px] font-bold tracking-[0.16em] text-[#c4fb09] uppercase">
+              Available
+            </span>
+          </div>
+          <div class="px-5 py-4">
+            <p class="text-[10px] font-bold tracking-[0.2em] text-white/40 uppercase">
+              Colors we work with
+            </p>
+            <p class="mt-2 text-[13px] leading-relaxed text-white/60">
+              Pink · Red · Blue Merle · Black Merle · Black &amp; Tan Merle · Lilac
+              Merle · Solid Color
+            </p>
+          </div>
+        </div>
+
+        <!-- What happens next -->
+        <div data-fade class="mt-7">
+          <p class="text-[10px] font-bold tracking-[0.24em] text-white/40 uppercase">
+            What happens next
+          </p>
+          <ol class="mt-4 space-y-4">
+            <li class="flex gap-3.5">
+              <span class={stepNumberClass}>01</span>
+              <div>
+                <p class="text-sm font-semibold text-white">Fill out the form</p>
+                <p class="mt-0.5 text-[13px] leading-relaxed text-white/50">
+                  Takes about 2 minutes. No commitment.
+                </p>
+              </div>
+            </li>
+            <li class="flex gap-3.5">
+              <span class={stepNumberClass}>02</span>
+              <div>
+                <p class="text-sm font-semibold text-white">Check your inbox + texts</p>
+                <p class="mt-0.5 text-[13px] leading-relaxed text-white/50">
+                  We send puppy details by email — please check your junk / spam folder.
+                </p>
+              </div>
+            </li>
+            <li class="flex gap-3.5">
+              <span class={stepNumberClass}>03</span>
+              <div>
+                <p class="text-sm font-semibold text-white">Choose your puppy</p>
+                <p class="mt-0.5 text-[13px] leading-relaxed text-white/50">
+                  We answer every question and help you pick the right fit.
+                </p>
+              </div>
+            </li>
+          </ol>
+        </div>
+
+        <!-- Direct contact -->
+        <div
+          data-fade
+          class="mt-8 flex flex-wrap items-center gap-x-5 gap-y-2 border-t border-white/10 pt-5 text-[12px] text-white/50"
+        >
+          <span class="text-[10px] font-bold tracking-[0.2em] uppercase">Prefer to talk?</span>
+          <a href={smsHref} class="inline-flex items-center gap-1.5 text-white/70 transition-colors hover:text-[#c4fb09]">
+            <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719" />
+            </svg>
+            Text us
+          </a>
+          <a href={whatsappHref} target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-white/70 transition-colors hover:text-[#c4fb09]">
+            <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z" />
+            </svg>
+            WhatsApp
+          </a>
+          <a href={phoneHref} class="inline-flex items-center gap-1.5 text-white/70 transition-colors hover:text-[#c4fb09]">
+            <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+            </svg>
+            {phone}
+          </a>
+        </div>
+      </section>
+
+      <!-- ===== Form column ===== -->
+      <section data-fade class="relative">
+        <div
+          class="relative overflow-hidden rounded-3xl border border-white/12 bg-[#0b0c0a]/85 p-5 shadow-[0_24px_80px_rgba(0,0,0,0.55)] backdrop-blur-md sm:p-8"
+        >
+          <div class="mb-6 flex items-start justify-between gap-4 border-b border-white/10 pb-5">
+            <div>
+              <h2 class="font-display text-2xl leading-none tracking-wide text-white uppercase sm:text-3xl">
+                Tell us about you
+              </h2>
+              <p class="mt-2 text-[13px] leading-relaxed text-white/50">
+                All fields marked required. We reply by email and text.
+              </p>
+            </div>
+            <span class="hidden shrink-0 items-center gap-1.5 rounded-full border border-white/10 bg-white/[0.04] px-3 py-1.5 text-[10px] font-bold tracking-[0.14em] text-white/50 uppercase sm:inline-flex">
+              <svg class="h-3 w-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <rect width="18" height="11" x="3" y="11" rx="2" ry="2" />
+                <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+              </svg>
+              Private
+            </span>
+          </div>
+
+          <form id="application-form" class="space-y-5">
+            <div class="grid grid-cols-1 gap-5 sm:grid-cols-2">
+              <div>
+                <label class={labelClass} for="first-name">First name</label>
+                <input
+                  id="first-name"
+                  name="first_name"
+                  type="text"
+                  class={inputClass}
+                  placeholder="Ex. John"
+                  autocomplete="given-name"
+                  minlength="2"
+                  maxlength="60"
+                  required
+                />
+              </div>
+              <div>
+                <label class={labelClass} for="last-name">Last name</label>
+                <input
+                  id="last-name"
+                  name="last_name"
+                  type="text"
+                  class={inputClass}
+                  placeholder="Ex. Taitor"
+                  autocomplete="family-name"
+                  minlength="2"
+                  maxlength="60"
+                  required
+                />
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 gap-5 sm:grid-cols-2">
+              <div>
+                <label class={labelClass} for="email">Email address</label>
+                <input
+                  id="email"
+                  name="email"
+                  type="email"
+                  class={inputClass}
+                  placeholder="example@mail.com"
+                  autocomplete="email"
+                  inputmode="email"
+                  required
+                />
+              </div>
+              <div>
+                <label class={labelClass} for="phone">Phone number</label>
+                <input
+                  id="phone"
+                  name="phone"
+                  type="tel"
+                  class={inputClass}
+                  placeholder="+1 (XXX) XXX-XXXX"
+                  autocomplete="tel"
+                  inputmode="tel"
+                  pattern="[0-9+()\-.\s]{7,20}"
+                  title="Enter a valid phone number with at least 7 digits"
+                  required
+                />
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 gap-5 sm:grid-cols-2">
+              <div>
+                <label class={labelClass} for="city-state">City &amp; state</label>
+                <input
+                  id="city-state"
+                  name="city_state"
+                  type="text"
+                  class={inputClass}
+                  placeholder="Los Angeles, CA"
+                  autocomplete="address-level2"
+                  maxlength="90"
+                  required
+                />
+              </div>
+              <div>
+                <label class={labelClass} for="timeline">
+                  When do you plan to add a puppy?
+                </label>
+                <input
+                  id="timeline"
+                  name="timeline"
+                  type="date"
+                  class={`${inputClass} [color-scheme:dark]`}
+                  required
+                />
+              </div>
+            </div>
+
+            <fieldset>
+              <legend class={labelClass}>What gender are you interested in?</legend>
+              <div class="grid grid-cols-1 gap-2.5 sm:grid-cols-3">
+                <label class="group relative cursor-pointer">
+                  <input
+                    type="radio"
+                    name="gender"
+                    value="Male"
+                    class="peer sr-only"
+                    required
+                  />
+                  <span class="flex items-center justify-center gap-2 rounded-xl border border-white/12 bg-white/[0.04] px-3 py-3 text-[13px] font-medium text-white/70 transition peer-checked:border-[#c4fb09]/70 peer-checked:bg-[#c4fb09]/12 peer-checked:text-[#c4fb09] peer-focus-visible:ring-4 peer-focus-visible:ring-[#c4fb09]/25 group-hover:border-white/25">
+                    <span aria-hidden="true" class="text-base leading-none">♂</span>
+                    Male
+                  </span>
+                </label>
+                <label class="group relative cursor-pointer">
+                  <input type="radio" name="gender" value="Female" class="peer sr-only" />
+                  <span class="flex items-center justify-center gap-2 rounded-xl border border-white/12 bg-white/[0.04] px-3 py-3 text-[13px] font-medium text-white/70 transition peer-checked:border-[#c4fb09]/70 peer-checked:bg-[#c4fb09]/12 peer-checked:text-[#c4fb09] peer-focus-visible:ring-4 peer-focus-visible:ring-[#c4fb09]/25 group-hover:border-white/25">
+                    <span aria-hidden="true" class="text-base leading-none">♀</span>
+                    Female
+                  </span>
+                </label>
+                <label class="group relative cursor-pointer">
+                  <input type="radio" name="gender" value="No preference" class="peer sr-only" />
+                  <span class="flex items-center justify-center gap-2 rounded-xl border border-white/12 bg-white/[0.04] px-3 py-3 text-[13px] font-medium text-white/70 transition peer-checked:border-[#c4fb09]/70 peer-checked:bg-[#c4fb09]/12 peer-checked:text-[#c4fb09] peer-focus-visible:ring-4 peer-focus-visible:ring-[#c4fb09]/25 group-hover:border-white/25">
+                    <span aria-hidden="true" class="text-base leading-none">✦</span>
+                    No preference
+                  </span>
+                </label>
+              </div>
+            </fieldset>
+
+            <div>
+              <label class={labelClass} for="heard-from">
+                How did you hear about us? <span class="font-normal text-white/30">(optional)</span>
+              </label>
+              <div class="relative">
+                <select id="heard-from" name="heard_from" class={selectClass}>
+                  <option value="">Select one</option>
+                  {REFERRAL_OPTIONS.map((option) => <option value={option}>{option}</option>)}
+                </select>
+                <svg class="pointer-events-none absolute top-1/2 right-4 h-4 w-4 -translate-y-1/2 text-white/40" viewBox="0 0 511.4 511.4" fill="none" aria-hidden="true">
+                  <path d="M490 343 272 561a16 16 0 0 1-23 0L31 343a16 16 0 0 1 12-27h435a16 16 0 0 1 12 27Z" fill="currentColor" />
+                </svg>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 gap-5">
+              <div>
+                <label class={labelClass} for="budget">
+                  What is your budget for a French Bulldog?
+                </label>
+                <div class="relative">
+                  <select id="budget" name="budget" class={selectClass} required>
+                    <option value="" disabled selected>Select your budget</option>
+                    {BUDGET_OPTIONS.map((option) => <option value={option}>{option}</option>)}
+                    <option value="$20000">$20000</option>
+                    <option value="$20000+">$20,000+</option>
+                  </select>
+                  <svg class="pointer-events-none absolute top-1/2 right-4 h-4 w-4 -translate-y-1/2 text-white/40" viewBox="0 0 511.4 511.4" fill="none" aria-hidden="true">
+                    <path d="M490 343 272 561a16 16 0 0 1-23 0L31 343a16 16 0 0 1 12-27h435a16 16 0 0 1 12 27Z" fill="currentColor" />
+                  </svg>
+                </div>
+              </div>
+
+              <div>
+                <label class={labelClass} for="puppy">
+                  Which available puppies are you interested in?
+                </label>
+                <div class="relative">
+                  <select id="puppy" name="puppy_interest" class={selectClass} required>
+                    <option value="" disabled selected>Select a color / option</option>
+                    {PUPPY_OPTIONS.map((option) => <option value={option}>{option}</option>)}
+                  </select>
+                  <svg class="pointer-events-none absolute top-1/2 right-4 h-4 w-4 -translate-y-1/2 text-white/40" viewBox="0 0 511.4 511.4" fill="none" aria-hidden="true">
+                    <path d="M490 343 272 561a16 16 0 0 1-23 0L31 343a16 16 0 0 1 12-27h435a16 16 0 0 1 12 27Z" fill="currentColor" />
+                  </svg>
+                </div>
+              </div>
+            </div>
+
+            <div>
+              <label class={labelClass} for="message">
+                Message <span class="font-normal text-white/30">(optional)</span>
+              </label>
+              <textarea
+                id="message"
+                name="message"
+                rows="4"
+                maxlength="1200"
+                class={`${inputClass} resize-y`}
+                placeholder="Additional message..."
+              ></textarea>
+            </div>
+
+            <!-- Honeypot -->
+            <div class="hidden" aria-hidden="true">
+              <label for="company">Company</label>
+              <input id="company" name="company" type="text" tabindex="-1" autocomplete="off" />
+            </div>
+
+            <div
+              id="form-error"
+              class="hidden rounded-xl border border-red-500/40 bg-red-500/10 px-4 py-3 text-sm text-red-200"
+              role="alert"
+              aria-live="assertive"
+            >
+              <p class="font-semibold">We couldn't send your application.</p>
+              <p id="form-error-detail" class="mt-0.5 text-xs text-red-300/90">
+                Check your connection and try again.
+              </p>
+            </div>
+
+            <div class="pt-1">
+              <button
+                id="submit-btn"
+                type="submit"
+                class="bg-boss-gradient group inline-flex h-13 w-full items-center justify-center gap-2.5 rounded-xl px-6 font-display text-lg tracking-[0.06em] text-black uppercase shadow-[0_10px_40px_rgba(196,251,9,0.18)] transition-transform duration-200 hover:brightness-105 active:scale-[0.99] focus:outline-none focus:ring-4 focus:ring-[#c4fb09]/30 disabled:cursor-not-allowed disabled:opacity-60"
+              >
+                <svg id="submit-spinner" class="hidden h-5 w-5 animate-spin" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
+                  <path class="opacity-90" fill="currentColor" d="M4 12a8 8 0 018-8v4a4 4 0 00-4 4H4z"></path>
+                </svg>
+                <span data-cta-label>Submit application</span>
+                <svg data-cta-arrow class="h-4 w-4 transition-transform duration-200 group-hover:translate-x-1" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M3 8h10M9 3l5 5-5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </button>
+
+              <p class="mt-3 flex items-center justify-center gap-1.5 text-center text-[11px] leading-relaxed text-white/35">
+                <svg class="h-3.5 w-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <rect width="18" height="11" x="3" y="11" rx="2" ry="2" />
+                  <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+                </svg>
+                Your information stays private. No spam, ever.
+              </p>
+            </div>
+          </form>
+
+          <!-- Success state -->
+          <div id="application-success" class="hidden py-4 text-center" role="status" aria-live="polite">
+            <div class="mx-auto flex h-16 w-16 items-center justify-center rounded-full border border-[#c4fb09]/40 bg-[#c4fb09]/12">
+              <svg class="h-8 w-8 text-[#c4fb09]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="m5 13 4 4L19 7" />
+              </svg>
+            </div>
+            <h2 class="font-display mt-5 text-3xl leading-none tracking-wide text-white uppercase sm:text-4xl">
+              Application received!
+            </h2>
+            <p id="success-name" class="mt-3 text-sm font-semibold text-[#c4fb09]"></p>
+            <p class="mx-auto mt-2 max-w-md text-[14px] leading-relaxed text-white/60">
+              Check your email <span class="font-medium text-white">(including junk / spam)</span>
+              and your text messages — we'll send you everything about our available
+              puppies shortly.
+            </p>
+            <div class="mx-auto mt-6 flex max-w-sm flex-col gap-2.5">
+              <a
+                href={smsHref}
+                class="inline-flex h-11 items-center justify-center gap-2 rounded-xl border border-white/12 bg-white/[0.05] text-[13px] font-semibold text-white transition-colors hover:border-white/25 hover:bg-white/[0.08]"
+              >
+                Text us now
+              </a>
+              <a
+                href={whatsappHref}
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex h-11 items-center justify-center gap-2 rounded-xl border border-[#c4fb09]/35 bg-[#c4fb09]/10 text-[13px] font-semibold text-[#c4fb09] transition-colors hover:bg-[#c4fb09]/20"
+              >
+                Message us on WhatsApp
+              </a>
+            </div>
+            <p class="mt-5 text-[11px] tracking-[0.16em] text-white/30 uppercase">
+              Ref: <span id="success-ref">—</span>
+            </p>
+          </div>
+        </div>
+
+        <p class="mt-4 px-2 text-center text-[11px] leading-relaxed text-white/30">
+          By submitting, you agree to our
+          <a href="/terms-and-conditions" class="underline underline-offset-2 hover:text-white/60">Terms &amp; Conditions</a>
+          and
+          <a href="/privacy-policy" class="underline underline-offset-2 hover:text-white/60">Privacy Policy</a>.
+        </p>
+      </section>
+    </main>
+
+    <footer data-fade class="mt-14 flex flex-col items-center justify-between gap-3 border-t border-white/10 pt-6 text-center sm:flex-row sm:text-left">
+      <p class="font-display text-[11px] tracking-[0.26em] text-white/35 uppercase">
+        © {new Date().getFullYear()} The Boss Frenchies
+      </p>
+      <div class="flex flex-wrap items-center justify-center gap-x-5 gap-y-2 text-[10px] tracking-[0.16em] text-white/35 uppercase">
+        <a href="/chenzo" class="hover:text-white/70">Home</a>
+        <a href="/payment-methods" class="hover:text-white/70">Payment Methods</a>
+        <a href="/terms-and-conditions" class="hover:text-white/70">Terms</a>
+        <a href="/privacy-policy" class="hover:text-white/70">Privacy</a>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    import {
+      APPLICATION_WEBHOOK_URL,
+      buildApplicationPayload,
+      UTM_KEYS,
+      type Gender,
+    } from "../lib/application";
+    import gsap from "gsap";
+
+    const form = document.getElementById("application-form") as HTMLFormElement | null;
+
+    if (form) {
+      const firstInput = document.getElementById("first-name") as HTMLInputElement;
+      const lastInput = document.getElementById("last-name") as HTMLInputElement;
+      const emailInput = document.getElementById("email") as HTMLInputElement;
+      const phoneInput = document.getElementById("phone") as HTMLInputElement;
+      const cityInput = document.getElementById("city-state") as HTMLInputElement;
+      const dateInput = document.getElementById("timeline") as HTMLInputElement;
+      const heardSelect = document.getElementById("heard-from") as HTMLSelectElement;
+      const budgetSelect = document.getElementById("budget") as HTMLSelectElement;
+      const puppySelect = document.getElementById("puppy") as HTMLSelectElement;
+      const messageInput = document.getElementById("message") as HTMLTextAreaElement;
+      const companyInput = document.getElementById("company") as HTMLInputElement;
+
+      const submitBtn = document.getElementById("submit-btn") as HTMLButtonElement | null;
+      const submitLabel = submitBtn?.querySelector<HTMLElement>("[data-cta-label]") ?? null;
+      const arrow = submitBtn?.querySelector<HTMLElement>("[data-cta-arrow]") ?? null;
+      const spinner = document.getElementById("submit-spinner");
+      const errorBox = document.getElementById("form-error");
+      const errorDetail = document.getElementById("form-error-detail");
+      const successBox = document.getElementById("application-success");
+      const successName = document.getElementById("success-name");
+      const successRef = document.getElementById("success-ref");
+
+      // Earliest selectable date = today (local time)
+      const today = new Date();
+      const pad = (n: number) => String(n).padStart(2, "0");
+      const todayISO = `${today.getFullYear()}-${pad(today.getMonth() + 1)}-${pad(today.getDate())}`;
+      dateInput.min = todayISO;
+
+      let submitting = false;
+
+      function hideError() {
+        errorBox?.classList.add("hidden");
+      }
+
+      function setLoading(loading: boolean) {
+        submitting = loading;
+        if (submitBtn) {
+          submitBtn.disabled = loading;
+          submitBtn.setAttribute("aria-busy", String(loading));
+        }
+        spinner?.classList.toggle("hidden", !loading);
+        arrow?.classList.toggle("hidden", loading);
+        if (submitLabel) submitLabel.textContent = loading ? "Sending…" : "Submit application";
+      }
+
+      function showError(detail: string) {
+        if (errorDetail) errorDetail.textContent = detail;
+        errorBox?.classList.remove("hidden");
+        errorBox?.scrollIntoView({ behavior: "smooth", block: "center" });
+      }
+
+      function generateRef(): string {
+        const alphabet = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789";
+        let out = "";
+        for (let i = 0; i < 5; i += 1) {
+          out += alphabet[Math.floor(Math.random() * alphabet.length)];
+        }
+        return `BOSS-${out}`;
+      }
+
+      const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      if (!reduced) {
+        gsap.from("[data-fade]", {
+          y: 22,
+          opacity: 0,
+          duration: 0.75,
+          stagger: 0.07,
+          ease: "power3.out",
+        });
+        gsap.to("#aurora-a", {
+          x: 50,
+          y: 30,
+          duration: 10,
+          yoyo: true,
+          repeat: -1,
+          ease: "sine.inOut",
+        });
+      }
+
+      form.addEventListener("submit", async (event) => {
+        event.preventDefault();
+        if (submitting) return;
+        hideError();
+
+        if (!form.reportValidity()) return;
+
+        if (dateInput.value && dateInput.value < todayISO) {
+          dateInput.setCustomValidity("Please choose today or a future date.");
+          dateInput.reportValidity();
+          dateInput.setCustomValidity("");
+          return;
+        }
+
+        const genderInput = form.querySelector<HTMLInputElement>(
+          'input[name="gender"]:checked',
+        );
+
+        // Honeypot: pretend success, never call the webhook.
+        if (companyInput.value.trim() !== "") {
+          form.classList.add("hidden");
+          successBox?.classList.remove("hidden");
+          return;
+        }
+
+        if (!genderInput) {
+          form.querySelector<HTMLInputElement>('input[name="gender"]')?.focus();
+          return;
+        }
+
+        const values = {
+          firstName: firstInput.value,
+          lastName: lastInput.value,
+          email: emailInput.value,
+          phone: phoneInput.value,
+          cityState: cityInput.value,
+          timeline: dateInput.value,
+          gender: genderInput.value as Gender,
+          heardFrom: heardSelect.value,
+          budget: budgetSelect.value,
+          puppy: puppySelect.value,
+          message: messageInput.value,
+        };
+
+        const params = new URLSearchParams(window.location.search);
+        const utm: Record<string, string> = {};
+        UTM_KEYS.forEach((key) => {
+          const raw = params.get(key);
+          if (raw) utm[key] = raw;
+        });
+
+        const reference = generateRef();
+        const payload = {
+          ...buildApplicationPayload({
+            values,
+            pageUrl: window.location.href,
+            submittedAt: new Date().toISOString(),
+            utm,
+          }),
+          reference,
+        };
+
+        const controller = new AbortController();
+        const timeout = window.setTimeout(() => controller.abort(), 15000);
+
+        setLoading(true);
+
+        try {
+          const response = await fetch(APPLICATION_WEBHOOK_URL, {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify(payload),
+            signal: controller.signal,
+          });
+
+          if (!response.ok) {
+            throw new Error(`Webhook responded with ${response.status}`);
+          }
+
+          window.sessionStorage.setItem(
+            "boss_application",
+            JSON.stringify({
+              reference,
+              email: payload.email,
+              puppy: payload.puppy_interest,
+              submittedAt: payload.submitted_at,
+            }),
+          );
+
+          const fbq = (window as unknown as { fbq?: (...args: unknown[]) => void }).fbq;
+          if (typeof fbq === "function") {
+            fbq("track", "Lead", {
+              content_name: "Puppy Application",
+              content_category: payload.puppy_interest,
+              currency: "USD",
+            });
+          }
+
+          if (successName) {
+            successName.textContent = `Thank you, ${payload.first_name}!`;
+          }
+          if (successRef) successRef.textContent = reference;
+
+          form.classList.add("hidden");
+          successBox?.classList.remove("hidden");
+          successBox?.scrollIntoView({ behavior: "smooth", block: "center" });
+        } catch (error) {
+          setLoading(false);
+          const detail =
+            error instanceof DOMException && error.name === "AbortError"
+              ? "The request took too long. Please try again."
+              : "Check your connection and try again. If it keeps failing, text us at +1 (702) 415-0055.";
+          showError(detail);
+          console.error("Application webhook failed:", error);
+        } finally {
+          window.clearTimeout(timeout);
+        }
+      });
+    }
+  </script>
+</Layout>

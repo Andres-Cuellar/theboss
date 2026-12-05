@@ -67,6 +67,13 @@ export const LINKS: BossLink[] = [
     tier: "primary",
   },
   {
+    icon: "paw",
+    label: "Puppy Application",
+    sub: "Available puppies · $7,500–$20,000+",
+    href: "/application",
+    tier: "primary",
+  },
+  {
     icon: "card",
     label: "Payment Methods",
     sub: "Zelle, Cash App, Apple Pay, PayPal & Venmo",
