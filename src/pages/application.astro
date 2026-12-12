@@ -15,10 +15,11 @@ const selectClass = `${inputClass} appearance-none pr-11 [color-scheme:dark]`;
 const stepNumberClass =
   "flex h-8 w-8 shrink-0 items-center justify-center rounded-full border border-[#c4fb09]/35 bg-[#c4fb09]/10 font-mono text-[11px] font-bold text-[#c4fb09]";
 
-const phone = "+1 (702) 415-0055";
-const phoneHref = "tel:+17024150055";
-const smsHref = "sms:+17024150055";
-const whatsappHref = "https://wa.me/17024150055";
+const phone = "+1 (725) 322-2120";
+const phoneHref = "tel:+17253222120";
+const smsHref = "sms:+17253222120";
+const whatsappHref = "https://wa.me/17253222120";
+const telegramHref = "https://t.me/thebossfrenchies";
 ---
 
 <Layout
@@ -44,7 +45,7 @@ const whatsappHref = "https://wa.me/17024150055";
     <header data-fade class="flex items-center justify-between gap-4 py-6">
       <a href="/chenzo" class="group flex min-w-0 items-center gap-3">
         <img
-          src="/logo-the-boss.jpg"
+          src="/logo-the-boss.png"
           alt="The Boss Frenchies LV — logo"
           width="1125"
           height="1125"
@@ -187,6 +188,17 @@ const whatsappHref = "https://wa.me/17024150055";
           class="mt-8 flex flex-wrap items-center gap-x-5 gap-y-2 border-t border-white/10 pt-5 text-[12px] text-white/50"
         >
           <span class="text-[10px] font-bold tracking-[0.2em] uppercase">Prefer to talk?</span>
+          <a
+            href={telegramHref}
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center gap-1.5 font-semibold text-[#c4fb09] transition-colors hover:text-[#14ed16]"
+          >
+            <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z" />
+            </svg>
+            Telegram
+          </a>
           <a href={smsHref} class="inline-flex items-center gap-1.5 text-white/70 transition-colors hover:text-[#c4fb09]">
             <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
               <path stroke-linecap="round" stroke-linejoin="round" d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719" />
@@ -464,6 +476,14 @@ const whatsappHref = "https://wa.me/17024150055";
             </p>
             <div class="mx-auto mt-6 flex max-w-sm flex-col gap-2.5">
               <a
+                href={telegramHref}
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex h-11 items-center justify-center gap-2 rounded-xl bg-boss-gradient text-[13px] font-bold text-black transition-transform hover:scale-[1.01]"
+              >
+                Message us on Telegram
+              </a>
+              <a
                 href={smsHref}
                 class="inline-flex h-11 items-center justify-center gap-2 rounded-xl border border-white/12 bg-white/[0.05] text-[13px] font-semibold text-white transition-colors hover:border-white/25 hover:bg-white/[0.08]"
               >
@@ -706,7 +726,7 @@ const whatsappHref = "https://wa.me/17024150055";
           const detail =
             error instanceof DOMException && error.name === "AbortError"
               ? "The request took too long. Please try again."
-              : "Check your connection and try again. If it keeps failing, text us at +1 (702) 415-0055.";
+              : "Check your connection and try again. If it keeps failing, text us at +1 (725) 322-2120.";
           showError(detail);
           console.error("Application webhook failed:", error);
         } finally {

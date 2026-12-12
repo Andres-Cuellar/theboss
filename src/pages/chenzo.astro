@@ -64,7 +64,7 @@ const marqueeRow = [...MARQUEE_WORDS, ...MARQUEE_WORDS];
     <!-- ===== Top bar: logo only ===== -->
     <header data-fade class="flex justify-center py-6">
       <img
-        src="/logo-the-boss.jpg"
+        src="/logo-the-boss.png"
         alt="The Boss Frenchies LV — logo"
         width="1125"
         height="1125"
@@ -174,7 +174,7 @@ const marqueeRow = [...MARQUEE_WORDS, ...MARQUEE_WORDS];
           {featured[0]?.label ?? "Lock-In Now"}
         </a>
         <a
-          href="tel:+17024150055"
+          href="tel:+17253222120"
           class="rounded-full border border-white/20 px-8 py-4 font-display text-lg tracking-wider uppercase transition-colors hover:border-[#c4fb09] hover:text-[#c4fb09]"
         >
           Call Now
@@ -241,7 +241,10 @@ const marqueeRow = [...MARQUEE_WORDS, ...MARQUEE_WORDS];
       <div class="grid grid-cols-1 gap-3 sm:grid-cols-2 sm:gap-4">
         {
           social.map((link, i) => (
-            <LinkCard link={link} index={String(i + 5).padStart(2, "0")} />
+            <LinkCard
+              link={link}
+              index={String(primary.length + i + 2).padStart(2, "0")}
+            />
           ))
         }
       </div>
@@ -253,6 +256,7 @@ const marqueeRow = [...MARQUEE_WORDS, ...MARQUEE_WORDS];
       </p>
       <p class="mt-1 text-xs text-white/30">Chenzo · French Bulldog Stud</p>
       <div class="mt-4 flex flex-wrap items-center justify-center gap-x-4 gap-y-2 text-[10px] tracking-wider text-white/35 uppercase">
+        <a href="/redes" class="text-[#c4fb09] hover:text-white/70">All Our Links</a>
         <a href="/terms-and-conditions" class="hover:text-white/70">Terms &amp; Conditions</a>
         <a href="/privacy-policy" class="hover:text-white/70">Privacy Policy</a>
       </div>

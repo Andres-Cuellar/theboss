@@ -8,7 +8,7 @@ import { PAYMENT_METHODS } from "../data/payments";
   title="Payment Methods | The Boss Frenchies LV"
   description="Official payment methods for The Boss Frenchies LV: Zelle, Cash App, Apple Pay, PayPal and Venmo. Tap to copy the code or number."
   path="/payment-methods"
-  image="/logo-the-boss.jpg"
+  image="/logo-the-boss.png"
 >
   <!-- Background Glow & Aurora layer -->
   <div
@@ -65,7 +65,7 @@ import { PAYMENT_METHODS } from "../data/payments";
       <!-- Compact Logo -->
       <div class="flex items-center gap-2">
         <img
-          src="/logo-the-boss.jpg"
+          src="/logo-the-boss.png"
           alt="The Boss Frenchies LV"
           width="32"
           height="32"
@@ -182,7 +182,7 @@ import { PAYMENT_METHODS } from "../data/payments";
         </p>
         <p>
           Then send us the{" "}
-          <span class="font-semibold text-white/80">payment screenshot by WhatsApp or SMS</span>
+          <span class="font-semibold text-white/80">payment screenshot by Telegram, WhatsApp or SMS</span>
           {" "}so we can confirm your order.
         </p>
         <p>Shipping is not included and is quoted separately.</p>
@@ -219,21 +219,35 @@ import { PAYMENT_METHODS } from "../data/payments";
         </div>
 
         <p class="text-[10.5px] leading-snug text-white/55 sm:text-xs">
-          Send your payment receipt by WhatsApp or SMS to{" "}
-          <a href="tel:+17024150055" class="font-semibold text-white/80 underline underline-offset-2">
-            (702) 415-0055
+          Send your payment receipt by Telegram, WhatsApp or SMS to{" "}
+          <a href="tel:+17253222120" class="font-semibold text-white/80 underline underline-offset-2">
+            (725) 322-2120
           </a>
           . Include your order reference so we can match it.
         </p>
 
-        <div class="grid grid-cols-2 gap-2">
+        <div class="grid grid-cols-3 gap-1.5 sm:gap-2">
+          <a
+            id="proof-telegram"
+            href="https://t.me/thebossfrenchies"
+            target="_blank"
+            rel="noopener noreferrer"
+            data-track="proof-telegram"
+            class="inline-flex h-10 items-center justify-center gap-1 rounded-xl bg-boss-gradient px-1 font-display text-[10px] tracking-[0.04em] text-black uppercase transition-transform active:scale-[0.97] sm:h-11 sm:text-[11px]"
+          >
+            <svg class="h-4 w-4 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z" />
+            </svg>
+            <span>Telegram</span>
+          </a>
+
           <a
             id="proof-whatsapp"
-            href="https://wa.me/17024150055"
+            href="https://wa.me/17253222120"
             target="_blank"
             rel="noopener noreferrer"
             data-track="proof-whatsapp"
-            class="inline-flex h-10 items-center justify-center gap-1.5 rounded-xl bg-[#14ed16] px-2 font-display text-[11px] tracking-[0.06em] text-black uppercase transition-transform active:scale-[0.97] sm:h-11 sm:text-xs"
+            class="inline-flex h-10 items-center justify-center gap-1 rounded-xl border border-white/20 bg-white/5 px-1 font-display text-[10px] tracking-[0.04em] text-white/85 uppercase transition-transform active:scale-[0.97] sm:h-11 sm:text-[11px]"
           >
             <svg class="h-4 w-4 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
               <path
@@ -245,9 +259,9 @@ import { PAYMENT_METHODS } from "../data/payments";
 
           <a
             id="proof-sms"
-            href="sms:+17024150055"
+            href="sms:+17253222120"
             data-track="proof-sms"
-            class="inline-flex h-10 items-center justify-center gap-1.5 rounded-xl border border-[#c4fb09]/70 bg-[#c4fb09]/10 px-2 font-display text-[11px] tracking-[0.06em] text-[#c4fb09] uppercase transition-transform active:scale-[0.97] sm:h-11 sm:text-xs"
+            class="inline-flex h-10 items-center justify-center gap-1 rounded-xl border border-[#c4fb09]/70 bg-[#c4fb09]/10 px-1 font-display text-[10px] tracking-[0.04em] text-[#c4fb09] uppercase transition-transform active:scale-[0.97] sm:h-11 sm:text-[11px]"
           >
             <svg
               class="h-4 w-4 shrink-0"
@@ -309,15 +323,23 @@ import { PAYMENT_METHODS } from "../data/payments";
 
       <div class="mt-4 flex flex-wrap items-center justify-center gap-2">
         <a
-          href="https://wa.me/17024150055"
+          href="https://t.me/thebossfrenchies"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="rounded-full border border-[#c4fb09]/50 bg-[#c4fb09]/10 px-3 py-1 text-[11px] font-semibold text-[#c4fb09] hover:bg-[#c4fb09] hover:text-black"
+        >
+          Telegram: @thebossfrenchies
+        </a>
+        <a
+          href="https://wa.me/17253222120"
           target="_blank"
           rel="noopener noreferrer"
           class="rounded-full border border-white/15 bg-white/5 px-3 py-1 text-[11px] font-semibold text-white/70 hover:border-[#14ed16] hover:text-[#14ed16]"
         >
-          WhatsApp: (702) 415-0055
+          WhatsApp: (725) 322-2120
         </a>
         <a
-          href="tel:+17024150055"
+          href="tel:+17253222120"
           class="rounded-full border border-white/15 bg-white/5 px-3 py-1 text-[11px] font-semibold text-white/70 hover:border-[#c4fb09] hover:text-[#c4fb09]"
         >
           Call
@@ -325,6 +347,7 @@ import { PAYMENT_METHODS } from "../data/payments";
       </div>
 
       <div class="mt-3 flex flex-wrap items-center justify-center gap-4 text-[10px] tracking-wider text-white/35 uppercase">
+        <a href="/redes" class="text-[#c4fb09] hover:text-white/70">All Our Links</a>
         <a href="/terms-and-conditions" class="hover:text-white/70">Terms &amp; Conditions</a>
         <a href="/privacy-policy" class="hover:text-white/70">Privacy Policy</a>
       </div>
@@ -568,10 +591,10 @@ import { PAYMENT_METHODS } from "../data/payments";
       const proofSms = document.getElementById("proof-sms") as HTMLAnchorElement | null;
 
       if (proofWhatsApp) {
-        proofWhatsApp.href = `https://wa.me/17024150055?text=${encodedProof}`;
+        proofWhatsApp.href = `https://wa.me/17253222120?text=${encodedProof}`;
       }
       if (proofSms) {
-        proofSms.href = `sms:+17024150055?body=${encodedProof}`;
+        proofSms.href = `sms:+17253222120?body=${encodedProof}`;
       }
     }
 

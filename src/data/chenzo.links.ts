@@ -3,6 +3,7 @@ export type BossIcon =
   | "paw"
   | "phone"
   | "chat"
+  | "telegram"
   | "whatsapp"
   | "instagram"
   | "facebook"
@@ -81,24 +82,32 @@ export const LINKS: BossLink[] = [
     tier: "primary",
   },
   {
+    icon: "telegram",
+    label: "Telegram",
+    sub: "Primary text channel",
+    href: "https://t.me/thebossfrenchies",
+    tier: "primary",
+    external: true,
+  },
+  {
     icon: "phone",
     label: "Call Now",
-    sub: "+1 (702) 415-0055",
-    href: "tel:+17024150055",
+    sub: "+1 (725) 322-2120",
+    href: "tel:+17253222120",
     tier: "primary",
   },
   {
     icon: "chat",
     label: "Text Us",
-    sub: "Fastest response",
-    href: "sms:+17024150055",
+    sub: "SMS · quick replies",
+    href: "sms:+17253222120",
     tier: "primary",
   },
   {
     icon: "whatsapp",
     label: "WhatsApp",
     sub: "Chat with the kennel",
-    href: "https://wa.me/17024150055",
+    href: "https://wa.me/17253222120",
     tier: "social",
     external: true,
   },

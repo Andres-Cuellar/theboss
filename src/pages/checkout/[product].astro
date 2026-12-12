@@ -19,7 +19,7 @@ const canonicalPath = product.id === DEFAULT_PRODUCT_ID ? "/checkout" : `/checko
   title={`${product.name} — Checkout | The Boss Frenchies LV`}
   description={`${product.name} — ${formatUSD(product.unitPrice)} per unit. Complete your details to continue to payment.`}
   path={canonicalPath}
-  image="/logo-the-boss.jpg"
+  image="/logo-the-boss.png"
   theme="light"
 >
   <CheckoutForm product={product} />
